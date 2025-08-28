@@ -1,0 +1,14 @@
+C:\Users\sadma\source\repos\Final Project\bin\Debug\net8.0\Final Project.exe
+C:\Users\sadma\source\repos\Final Project\bin\Debug\net8.0\Final Project.deps.json
+C:\Users\sadma\source\repos\Final Project\bin\Debug\net8.0\Final Project.runtimeconfig.json
+C:\Users\sadma\source\repos\Final Project\bin\Debug\net8.0\Final Project.dll
+C:\Users\sadma\source\repos\Final Project\bin\Debug\net8.0\Final Project.pdb
+C:\Users\sadma\source\repos\Final Project\obj\Debug\net8.0\Final Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\source\repos\Final Project\obj\Debug\net8.0\Final Project.AssemblyInfoInputs.cache
+C:\Users\sadma\source\repos\Final Project\obj\Debug\net8.0\Final Project.AssemblyInfo.cs
+C:\Users\sadma\source\repos\Final Project\obj\Debug\net8.0\Final Project.csproj.CoreCompileInputs.cache
+C:\Users\sadma\source\repos\Final Project\obj\Debug\net8.0\Final Project.dll
+C:\Users\sadma\source\repos\Final Project\obj\Debug\net8.0\refint\Final Project.dll
+C:\Users\sadma\source\repos\Final Project\obj\Debug\net8.0\Final Project.pdb
+C:\Users\sadma\source\repos\Final Project\obj\Debug\net8.0\Final Project.genruntimeconfig.cache
+C:\Users\sadma\source\repos\Final Project\obj\Debug\net8.0\ref\Final Project.dll
